@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="quiz-wrapper">
+      <div class="quiz-header">
+          <h2 id="quiz-title">Master Mind Challenge</h2>
+          <div class="progress-container">
+              <div id="progress-bar"></div>
+          </div>
+      </div>
+
+      <div id="game-container">
+        <div id="question-box">
+          <p id="question-text">Loading your challenge...</p>
+          <div id="answer-buttons" class="btn-grid"></div>
+        </div>
+          
+      <div id="result-screen" class="hide">
+        <h3>Quiz Complete!</h3>
+        <p id="score-text"></p>
+        <button id="restart-btn" onclick="startQuiz()">Play Again</button>
+        <p class="share-text">Challenge your friends on WhatsApp!</p>
+      </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

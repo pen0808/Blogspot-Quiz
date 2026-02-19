@@ -1,0 +1,54 @@
+/*<style>*/
+#quiz-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quiz-header { text-align: center; margin-bottom: 20px; }
+
+/* Progress Bar for UX */
+.progress-container {
+    width: 100%;
+    background: #eee;
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #2ecc71;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 15px;
+    border: 2px solid #3498db;
+    background: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn:hover { background: #3498db; color: white; }
+.correct { background: #2ecc71 !important; color: white; border-color: #27ae60; }
+.wrong { background: #e74c3c !important; color: white; border-color: #c0392b; }
+
+.hide { display: none; }
+
+#result-screen { text-align: center; padding: 20px; }
+/*</style> */
